@@ -14,3 +14,4 @@
 
 - [Basic terminologies](01-Basic-terminologies.md)
 - [OSI model](02-OSI-model.md)
+- [Networking devices](03-Networking-Devices.md)
