@@ -3,8 +3,6 @@ description: Markdown writing and navigation conventions
 applyTo: "**/*.md"
 ---
 
----
-
 These conventions do not apply to any file under the repository's `.github/` folder, including its subfolders. Skip all rules below for those files.
 
 - Do not use em dashes or emojis in Markdown files.
